@@ -9,6 +9,7 @@
 Weekly Update: software-3 Project (Nov 15 - Nov 22, 2024)
 
 Summary:
+
 This week, I focused on improving the toy page design and user experience. The toy page is now fully responsive.
 
 Tasks Completed:
